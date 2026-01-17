@@ -1,0 +1,17 @@
+<html>
+    <head>
+        <title>
+            HTML
+        </title>
+    </head>
+    <body>
+        <h1>
+                  Intro to HTML
+        </h1>
+        <h2>
+            <p>
+                 HTML is a programming language. It is used to create and structure content on the World Wide Web. It acts as a fundamental building block for every webpage, using a system of tags and elements to tell web browsers how to display text, images, links and other multimedia.
+            </p>   
+        </h2>
+    </body>
+</html>
